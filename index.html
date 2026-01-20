@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VOCALLOGIC Helper - Professional vocal training tools and programs by VOCALLOGIC">
+    <title>VOCALLOGIC Helper - Professional Vocal Training Tools</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Using Archivo for display (variable weight) and Inter Tight for body -->
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="nav-logo">VOCALLOGIC Helper</a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#why" class="nav-link">Why VOCALLOGIC</a></li>
+                    <li class="nav-item"><a href="#consultation" class="nav-link">상담 신청</a></li>
+                    <li class="nav-item"><a href="#features" class="nav-link">Tools</a></li>
+                </ul>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Gear Animation Placeholder -->
+    <section class="hero" id="hero">
+        <div class="hero-animation-container">
+            <!-- Placeholder for custom gear animation -->
+            <div class="gear-placeholder" aria-hidden="true">
+                <div class="gear-message">GEAR ANIMATION PLACEHOLDER</div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line" data-line="1">VOCALLOGIC</span>
+                <span class="title-line" data-line="2">Helper</span>
+            </h1>
+            <p class="hero-subtitle">체계적인 보컬 트레이닝을 위한 전문 도구 모음</p>
+            <a href="#features" class="cta-primary">도구 살펴보기</a>
+        </div>
+
+        <!-- Waveform accent element -->
+        <div class="waveform-accent waveform-hero" aria-hidden="true"></div>
+    </section>
+
+    <!-- About VOCALLOGIC Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">
+                        <span class="title-accent">VOCALLOGIC</span>
+                        <span class="title-main">전문적인 보컬 트레이닝의 시작</span>
+                    </h2>
+
+                    <div class="about-text">
+                        <p class="lead-paragraph">
+                            VOCALLOGIC은 6년 이상의 보컬 트레이닝 경험과 2만 명 이상의 구독자를 보유한 YouTube 채널에서 시작되었습니다.
+                        </p>
+
+                        <p>
+                            우리의 미션은 모든 보컬리스트가 체계적이고 과학적인 방법으로
+                            자신의 목소리를 발전시킬 수 있도록 돕는 것입니다.
+                            단순한 팁이 아닌, 실질적인 성장을 위한 시스템을 제공합니다.
+                        </p>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">6+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">20K+</div>
+                            <div class="stat-label">YouTube Subscribers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">∞</div>
+                            <div class="stat-label">Vocal Potential</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual">
+                    <!-- Frequency bars visualization -->
+                    <div class="frequency-bars" aria-hidden="true">
+                        <div class="freq-bar" style="--height: 0.3; --delay: 0s;"></div>
+                        <div class="freq-bar" style="--height: 0.6; --delay: 0.1s;"></div>
+                        <div class="freq-bar" style="--height: 0.8; --delay: 0.2s;"></div>
+                        <div class="freq-bar" style="--height: 1.0; --delay: 0.3s;"></div>
+                        <div class="freq-bar" style="--height: 0.7; --delay: 0.4s;"></div>
+                        <div class="freq-bar" style="--height: 0.4; --delay: 0.5s;"></div>
+                        <div class="freq-bar" style="--height: 0.5; --delay: 0.6s;"></div>
+                        <div class="freq-bar" style="--height: 0.9; --delay: 0.7s;"></div>
+                        <div class="freq-bar" style="--height: 0.6; --delay: 0.8s;"></div>
+                        <div class="freq-bar" style="--height: 0.3; --delay: 0.9s;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="waveform-accent waveform-about" aria-hidden="true"></div>
+    </section>
+
+    <!-- Why VocalLogic Section -->
+    <section class="why-vocallogic" id="why">
+        <div class="container">
+            <h2 class="section-title centered">
+                <span class="title-accent">Why</span>
+                <span class="title-main">VOCALLOGIC이어야 하는 이유</span>
+            </h2>
+
+            <div class="venn-diagram-container">
+                <!-- SVG Venn Diagram -->
+                <svg class="venn-diagram" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Circle 1: 발성 전문가 (Top) -->
+                    <g class="venn-circle" data-circle="vocal-expert">
+                        <circle cx="300" cy="140" r="120" class="circle circle-1" />
+                        <text x="300" y="60" class="circle-label">발성 전문가</text>
+                    </g>
+
+                    <!-- Circle 2: 레코딩 작업 (Bottom Left) -->
+                    <g class="venn-circle" data-circle="recording">
+                        <circle cx="230" cy="260" r="120" class="circle circle-2" />
+                        <text x="150" y="330" class="circle-label">레코딩 작업</text>
+                    </g>
+
+                    <!-- Circle 3: 공연 활동 (Bottom Right) -->
+                    <g class="venn-circle" data-circle="performance">
+                        <circle cx="370" cy="260" r="120" class="circle circle-3" />
+                        <text x="420" y="330" class="circle-label">공연 활동</text>
+                    </g>
+
+                    <!-- Center intersection label -->
+                    <text x="300" y="200" class="center-label">VOCALLOGIC</text>
+                </svg>
+
+                <!-- Detail display area below circles -->
+                <div class="venn-detail-area">
+                    <!-- Detail for Circle 1: 발성 전문가 -->
+                    <div class="venn-detail" data-detail="vocal-expert">
+                        <h3 class="detail-title">발성 전문가</h3>
+                        <ul class="detail-list">
+                            <li>전, 한국발성교정협회 실용음악 간사 및 실기 강사</li>
+                            <li>SLS 프리서트 자격</li>
+                            <li>논문 2편 발표, 1편 미발표</li>
+                        </ul>
+                    </div>
+
+                    <!-- Detail for Circle 2: 레코딩 작업 -->
+                    <div class="venn-detail" data-detail="recording">
+                        <h3 class="detail-title">레코딩 작업</h3>
+                        <ul class="detail-list">
+                            <li>보컬 레코딩</li>
+                            <li>코러스 메이킹</li>
+                            <li>스튜디오 프로덕션 경험</li>
+                        </ul>
+                    </div>
+
+                    <!-- Detail for Circle 3: 공연 활동 -->
+                    <div class="venn-detail" data-detail="performance">
+                        <h3 class="detail-title">공연 활동</h3>
+                        <ul class="detail-list">
+                            <li>아시아 갓 탤런트 본선 참가</li>
+                            <li>부산국제 합창제 Pop & Gospel 부문 1위</li>
+                            <li>아카펠라 라울, 프리티, CCM 보컬그룹 바라쿠</li>
+                            <li>프로젝트 그룹 레인보우브릿지</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="waveform-accent waveform-why" aria-hidden="true"></div>
+    </section>
+
+    <!-- Consultation Section -->
+    <section class="consultation" id="consultation">
+        <div class="container">
+            <div class="consultation-content">
+                <div class="consultation-text">
+                    <h2 class="section-title">
+                        <span class="title-accent">Consultation</span>
+                        <span class="title-main">1:1 보컬 상담 신청</span>
+                    </h2>
+
+                    <p class="consultation-description">
+                        당신의 보컬 고민을 함께 나눠보세요.
+                        전문적인 분석과 맞춤형 솔루션을 제공합니다.
+                    </p>
+
+                    <ul class="consultation-benefits">
+                        <li class="benefit-item">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>현재 보컬 상태 정확한 진단</span>
+                        </li>
+                        <li class="benefit-item">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>개인 맞춤형 트레이닝 계획 수립</span>
+                        </li>
+                        <li class="benefit-item">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>장기적 성장 로드맵 제시</span>
+                        </li>
+                        <li class="benefit-item">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>과학적 발성 교정 및 개선</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="consultation-form-container">
+                    <form class="consultation-form" id="consultation-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">이름</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="홍길동" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">이메일</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="example@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">연락처</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="010-0000-0000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experience" class="form-label">보컬 경력</label>
+                            <select id="experience" name="experience" class="form-select">
+                                <option value="">선택해주세요</option>
+                                <option value="beginner">초보 (1년 미만)</option>
+                                <option value="intermediate">중급 (1-3년)</option>
+                                <option value="advanced">고급 (3년 이상)</option>
+                                <option value="professional">전문가</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">상담 내용</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="보컬 관련 고민이나 목표를 자유롭게 작성해주세요." rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit">상담 신청하기</button>
+
+                        <p class="form-note">
+                            * 신청하신 내용은 24시간 내에 검토 후 연락드립니다.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="waveform-accent waveform-consultation" aria-hidden="true"></div>
+    </section>
+
+    <!-- Features/Tools Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title centered">
+                <span class="title-accent">Tools</span>
+                <span class="title-main">보컬 트레이닝 도구</span>
+            </h2>
+
+            <div class="tools-grid">
+                <!-- Tool Card 1 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Vocal Range Tracker</h3>
+                    <p class="tool-description">당신의 음역대를 정확하게 측정하고 진행 상황을 시각적으로 추적합니다.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+
+                <!-- Tool Card 2 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Practice Session Logger</h3>
+                    <p class="tool-description">연습 세션을 기록하고 분석하여 효율적인 학습 패턴을 발견하세요.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+
+                <!-- Tool Card 3 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/>
+                            <circle cx="18" cy="16" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Song Database</h3>
+                    <p class="tool-description">협업 기반 곡 데이터베이스로 음역대, 난이도, 테크닉 정보를 공유합니다.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+
+                <!-- Tool Card 4 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Vocal Exercise Library</h3>
+                    <p class="tool-description">목적별로 분류된 보컬 운동 라이브러리로 효과적인 워밍업을 시작하세요.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+
+                <!-- Tool Card 5 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Progress Analytics</h3>
+                    <p class="tool-description">데이터 기반 인사이트로 당신의 보컬 성장을 명확하게 파악하세요.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+
+                <!-- Tool Card 6 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Technique Analyzer</h3>
+                    <p class="tool-description">발성 테크닉을 분석하고 개선점을 제안받아 빠르게 성장하세요.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+
+                <!-- Tool Card 7 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Community Challenges</h3>
+                    <p class="tool-description">커뮤니티와 함께하는 보컬 챌린지로 동기부여와 성장을 동시에.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+
+                <!-- Tool Card 8 -->
+                <article class="tool-card" data-status="coming-soon">
+                    <div class="tool-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <h3 class="tool-name">Smart Practice Planner</h3>
+                    <p class="tool-description">AI 기반 맞춤형 연습 계획으로 최적의 학습 경로를 제시합니다.</p>
+                    <span class="tool-status">Coming Soon</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">VOCALLOGIC</h3>
+                    <p class="footer-tagline">체계적인 보컬 성장을 위한 파트너</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-heading">Connect</h4>
+                    <ul class="social-links">
+                        <li><a href="https://youtube.com/@vocallogic" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                        <li><a href="https://instagram.com/vocallogic" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="mailto:contact@vocallogic.com">Email</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="social-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#features">Tools</a></li>
+                        <li><a href="#">Blog (Coming Soon)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 VOCALLOGIC. All rights reserved.</p>
+                <p class="built-with">Built with precision and passion for vocal excellence</p>
+            </div>
+        </div>
+
+        <!-- Footer waveform -->
+        <div class="waveform-accent waveform-footer" aria-hidden="true"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
